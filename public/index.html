@@ -27,8 +27,8 @@
   --serif:"Source Serif 4","Source Serif Pro",Times,"Times New Roman",serif;
   --sans:"Open Sans",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{display:grid;place-items:center;overflow:hidden;color:#fff;font-family:var(--sans);
+html,body{margin:0}
+body{display:flex;flex-direction:column;align-items:center;min-height:100vh;overflow-x:hidden;color:#fff;font-family:var(--sans);
   background:
    radial-gradient(ellipse at 50% 42%,rgba(24,44,75,0) 0,rgba(14,26,46,.8) 85%),
    repeating-linear-gradient(90deg,transparent 0 40px,rgba(196,18,48,.62) 40px 54px,transparent 54px 66px,rgba(253,181,21,.55) 66px 67px,transparent 67px 79px,rgba(0,94,48,.55) 79px 83px,transparent 83px 120px),
@@ -38,7 +38,7 @@ body{display:grid;place-items:center;overflow:hidden;color:#fff;font-family:var(
 .wordmark{position:fixed;top:max(16px,env(safe-area-inset-top));left:16px;width:108px;aspect-ratio:1;line-height:0}
 .wordmark svg{display:block;width:100%;height:100%}
 .wordmark text{font-family:"Bodoni Moda","Bauer Bodoni Bold","Bodoni MT",Didot,"Times New Roman",serif;font-weight:700;fill:#fff;letter-spacing:0}
-.wrap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px;max-width:480px;
+.wrap{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;max-width:480px;
   transition:transform .45s cubic-bezier(.5,0,.8,.4),opacity .45s}
 .wrap.out{transform:scale(1.12);opacity:0}
 .stage{position:relative;width:min(80vw,340px);aspect-ratio:1}
@@ -161,5 +161,5 @@ h1{margin:26px 0 6px;font-family:var(--serif);font-size:clamp(22px,6.2vw,30px);l
   arm();
 })();
 </script>
-<footer style="position:fixed;left:0;right:0;bottom:0;z-index:5;padding:12px 16px;text-align:center;font:400 13px var(--sans);color:rgba(224,224,224,.75)">Created by <a href="https://github.com/Johnz-8" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Johnz-8</a> · Source: <a href="https://github.com/Johnz-8/Carnegie-Milkdragon-University" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Carnegie-Milkdragon-University</a></footer></body>
+<footer style="position:static;width:100%;box-sizing:border-box;margin-top:auto;padding:12px 16px;text-align:center;font:400 13px var(--sans);color:rgba(224,224,224,.75)">Created by <a href="https://github.com/Johnz-8" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Johnz-8</a> · Source: <a href="https://github.com/Johnz-8/Carnegie-Milkdragon-University" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Carnegie-Milkdragon-University</a></footer></body>
 </html>
