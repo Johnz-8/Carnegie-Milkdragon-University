@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
 <link rel="preconnect" href="https://fonts.googleapis.com"> 
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
-   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet"> 
+   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,800&display=swap" rel="stylesheet"> 
    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23C41230'/><text x='32' y='45' font-family='Bodoni Moda, Bauer Bodoni Bold, Bodoni MT, Didot, serif' font-size='44' font-weight='700' fill='%23FFFFFF' text-anchor='middle'>C</text></svg>">
 <noscript><meta http-equiv="refresh" content="3;url=https://www.cmu.edu/"></noscript>
 <style>
@@ -35,9 +35,9 @@ body{display:flex;flex-direction:column;align-items:center;min-height:100vh;over
    repeating-linear-gradient(0deg,transparent 0 40px,rgba(196,18,48,.62) 40px 54px,transparent 54px 66px,rgba(253,181,21,.55) 66px 67px,transparent 67px 79px,rgba(0,94,48,.55) 79px 83px,transparent 83px 120px),
    var(--navy)}
 /* University logo: red square with the white three-line stacked wordmark, set lower-left */
-.wordmark{position:fixed;top:max(16px,env(safe-area-inset-top));left:16px;width:108px;aspect-ratio:1;line-height:0}
+.wordmark{position:fixed;top:max(16px,env(safe-area-inset-top));left:16px;width:108px;aspect-ratio:1;line-height:0}@media (max-width:600px){.wordmark{width:150px;height:150px}}
 .wordmark svg{display:block;width:100%;height:100%}
-.wordmark text{font-family:"Bodoni Moda","Bauer Bodoni Bold","Bodoni MT",Didot,"Times New Roman",serif;font-weight:700;fill:#fff;letter-spacing:0}
+.wordmark text{font-family:"Bodoni Moda","Bauer Bodoni Bold","Bodoni MT",Didot,"Times New Roman",serif;font-weight:800;font-variation-settings:"opsz" 6;font-optical-sizing:auto;fill:#fff;letter-spacing:0}
 .wrap{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;max-width:480px;
   transition:transform .45s cubic-bezier(.5,0,.8,.4),opacity .45s}
 .wrap.out{transform:scale(1.12);opacity:0}
@@ -68,7 +68,7 @@ h1{margin:26px 0 6px;font-family:var(--serif);font-size:clamp(22px,6.2vw,30px);l
 </style>
 </head>
 <body>
-<div class="wordmark" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false"><rect width="100" height="100" fill="#C41230"/><text x="9" y="62" font-size="14.6" font-weight="700" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="56" lengthAdjust="spacingAndGlyphs">Carnegie</text><text x="9" y="76.2" font-size="14.6" font-weight="700" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="68" lengthAdjust="spacingAndGlyphs">Milkdragon</text><text x="9" y="90.4" font-size="14.6" font-weight="700" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="63.5" lengthAdjust="spacingAndGlyphs">University</text></svg></div>
+<div class="wordmark" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false"><rect width="100" height="100" fill="#C41230"/><text x="9" y="62" font-size="14.6" font-weight="800" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="56" lengthAdjust="spacingAndGlyphs">Carnegie</text><text x="9" y="76.2" font-size="14.6" font-weight="800" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="68" lengthAdjust="spacingAndGlyphs">Milkdragon</text><text x="9" y="90.4" font-size="14.6" font-weight="800" font-family="Bodoni Moda", "Bauer Bodoni Bold", "Bodoni MT", "Didot", "Times New Roman", serif fill="#FFFFFF" textLength="63.5" lengthAdjust="spacingAndGlyphs">University</text></svg></div>
 <main class="wrap" id="wrap">
   <div class="stage">
     <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
